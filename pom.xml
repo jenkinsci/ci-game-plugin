@@ -133,7 +133,7 @@
     <dependency>
       <groupId>org.jvnet.hudson.plugins</groupId>
       <artifactId>pmd</artifactId>
-      <version>3.1</version>
+      <version>3.50</version>
       <optional>true</optional>
     </dependency>
     <dependency>
